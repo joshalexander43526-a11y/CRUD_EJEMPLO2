@@ -14,7 +14,7 @@ h1, h2{
     margin: 20px;
 }
 
-/* FORMULARIO */
+
 .usser-form form{
     display: flex;
     flex-direction: column;
@@ -51,7 +51,7 @@ h1, h2{
     background: #00796b;
 }
 
-/* TABLA */
+
 .ussers-table{
     width: 90%;
     margin: 20px auto;
@@ -76,12 +76,12 @@ table th, table td{
     text-align: center;
 }
 
-/* ENLACES */
+
 a{
     text-decoration: none;
 }
 
-/* BOTÓN EDITAR */
+
 .usser-table--edit{
     padding: 6px 10px;
     border-radius: 5px;
@@ -93,7 +93,7 @@ a{
     background: #00796b;
 }
 
-/* BOTÓN ELIMINAR */
+
 .usser-table--delete{
     padding: 6px 10px;
     border-radius: 5px;
