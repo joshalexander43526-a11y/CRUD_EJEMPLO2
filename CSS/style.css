@@ -1,0 +1,106 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: 'Segoe UI', sans-serif;
+    text-align: center;
+    background: #f4f6f8;
+}
+
+h1, h2{
+    margin: 20px;
+}
+
+/* FORMULARIO */
+.usser-form form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 300px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.usser-form input[type=text]{
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+}
+
+.usser-form input[type=text]:focus{
+    border-color: #009688;
+}
+
+.usser-form input[type=submit]{
+    padding: 10px;
+    background: #009688;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.usser-form input[type=submit]:hover{
+    background: #00796b;
+}
+
+/* TABLA */
+.ussers-table{
+    width: 90%;
+    margin: 20px auto;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table tr{
+    background-color: #fff;
+    border-bottom: 1px solid #ddd;
+}
+
+table tr:hover{
+    background-color: #f1f1f1;
+}
+
+table th, table td{
+    padding: 12px;
+    text-align: center;
+}
+
+/* ENLACES */
+a{
+    text-decoration: none;
+}
+
+/* BOTÓN EDITAR */
+.usser-table--edit{
+    padding: 6px 10px;
+    border-radius: 5px;
+    color: #fff;
+    background: #009688;
+}
+
+.usser-table--edit:hover{
+    background: #00796b;
+}
+
+/* BOTÓN ELIMINAR */
+.usser-table--delete{
+    padding: 6px 10px;
+    border-radius: 5px;
+    color: #fff;
+    background: #b71c1c;
+}
+
+.usser-table--delete:hover{
+    background: #8e0000;
+}
